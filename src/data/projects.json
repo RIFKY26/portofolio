@@ -67,29 +67,10 @@
     "category": "Web Full-Stack"
   },
   {
-    "name": "PC Builder",
-    "repo": "Pc_Builder",
-    "description": "Rekomendasi rakitan PC berdasarkan anggaran dan kompatibilitas menggunakan pencarian backtracking.",
-    "techStack": [
-      "PHP",
-      "Python",
-      "HTML",
-      "CSS",
-      "Bootstrap"
-    ],
-    "visibility": "public",
-    "updatedAt": "2026-01-05",
-    "show": true,
-    "pin": true,
-    "githubUrl": "https://github.com/RIFKY26/Pc_Builder",
-    "demoUrl": "",
-    "role": "",
-    "category": "AI & Algoritma"
-  },
-  {
     "name": "Rakit — PC Builder",
     "repo": "Rakit-PC-Builder",
     "description": "Aplikasi web yang menyusun rekomendasi rakitan PC otomatis berdasarkan budget dan kebutuhan Gaming, Editing, Coding, atau Office. Dilengkapi pemeriksaan kompatibilitas, analisis AI opsional, dan tautan belanja Shopee Affiliate.",
+    "cardDescription": "Penyusun rakitan PC otomatis sesuai budget dan kebutuhan, dengan cek kompatibilitas serta rekomendasi komponen.",
     "techStack": [
       "Next.js 15",
       "React 19",

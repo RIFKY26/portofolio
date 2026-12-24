@@ -1,5 +1,5 @@
 export function ProjectArt({repo}: {repo: string}) {
-  const type = repo === "pelajarin-dinamis" ? "learn" : repo === "SatSet-Web" ? "ride" : repo === "AdoptMeow" ? "adopt" : repo === "Pc_Builder" || repo === "Rakit-PC-Builder" ? "pc" : repo === "Mulmed_game" ? "novel" : "game";
+  const type = repo === "pelajarin-dinamis" ? "learn" : repo === "SatSet-Web" ? "ride" : repo === "AdoptMeow" ? "adopt" : repo === "Rakit-PC-Builder" ? "pc" : repo === "Mulmed_game" ? "novel" : "game";
   const screenshot = repo === "pelajarin-dinamis" ? "/images/projects/pelajarin.png" : repo === "SatSet-Web" ? "/images/projects/satset.png" : repo === "AdoptMeow" ? "/images/projects/adoptmeow.png" : repo === "Rakit-PC-Builder" ? "/images/projects/rakit-pc-builder.png" : null;
   return <div className={`project-art art-${type}`} aria-hidden="true">
     <svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice">

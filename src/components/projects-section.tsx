@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
-import { categories, type Category, type Project } from "@/lib/project-types";
+import { type Category, type Project } from "@/lib/project-types";
 import { Icon } from "./icons";
 import { ProjectArt } from "./project-art";
 
@@ -20,6 +20,12 @@ export function ProjectsSection({orderedProjects}: {orderedProjects: Project[]})
   const [category, setCategory] = useState<Category>("Semua");
   const [selected, setSelected] = useState<Project | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
+  const categories: Category[] = [
+    "Semua",
+    ...(["Web Full-Stack", "Game", "AI & Algoritma"] as const).filter(category =>
+      orderedProjects.some(project => project.category === category)
+    ),
+  ];
   const section = useRef<HTMLElement>(null);
   useEffect(() => {
     if (selected && !dialog.current?.open) dialog.current?.showModal();
@@ -70,7 +76,7 @@ export function ProjectsSection({orderedProjects}: {orderedProjects: Project[]})
             <p className="card-category">{project.category}{project.pin && <span className="featured-label"><Icon name="spark" size={12}/> Featured</span>}</p>
             <h3>{project.name}</h3>
             {project.role && <p className="role-label">{project.role}</p>}
-            <p className="card-description">{project.description}</p>
+            <p className="card-description">{project.cardDescription ?? project.description}</p>
             {project.note && <p className="project-note">{project.note}</p>}
             <div className="badges">{project.techStack.map(t => <span key={t}>{t}</span>)}</div>
             <div className="card-footer">

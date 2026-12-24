@@ -1,9 +1,9 @@
-export const categories = ["Semua", "Web Full-Stack", "Game", "AI & Algoritma"] as const;
-export type Category = (typeof categories)[number];
+export type Category = "Semua" | "Web Full-Stack" | "Game" | "AI & Algoritma";
 export type Project = {
   name: string;
   repo: string;
   description: string;
+  cardDescription?: string;
   techStack: string[];
   visibility: string;
   updatedAt: string;
