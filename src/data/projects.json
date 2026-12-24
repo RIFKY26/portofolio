@@ -1,0 +1,183 @@
+[
+  {
+    "name": "PELAJARIN Dinamis",
+    "repo": "pelajarin-dinamis",
+    "description": "Platform pembelajaran gamifikasi adaptif dengan dashboard siswa, guru, dan orang tua yang menggunakan Supabase.",
+    "techStack": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL"
+    ],
+    "visibility": "public",
+    "updatedAt": "2026-12-22",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/pelajarin-dinamis",
+    "demoUrl": "https://pelajarin-flame.vercel.app/",
+    "role": "",
+    "category": "Web Full-Stack"
+  },
+  {
+    "name": "SatSet Web",
+    "repo": "SatSet-Web",
+    "description": "Demo web interaktif SatRide dan SatSend berbasis Next.js PWA dengan transaksi yang disimulasikan di browser.",
+    "techStack": [
+      "Go",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Leaflet",
+      "Kubernetes",
+      "Jenkins"
+    ],
+    "visibility": "public",
+    "updatedAt": "2026-12-22",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/SatSet-Web",
+    "demoUrl": "https://sat-set-web.vercel.app/",
+    "role": "",
+    "category": "Web Full-Stack",
+    "note": "Sepuluh microservice Go merupakan rancangan arsitektur backend. Demo web live berupa aplikasi Next.js PWA."
+  },
+  {
+    "name": "AdoptMeow",
+    "repo": "AdoptMeow",
+    "description": "Platform adopsi, pelaporan kucing terlantar, donasi, dan perawatan kucing berbasis Web (Vue 3) & Mobile (Expo) dengan arsitektur 3 peran (Adopter, Shelter, Admin) yang terhubung ke Supabase.",
+    "techStack": [
+      "Vue",
+      "Vite",
+      "Pinia",
+      "JavaScript",
+      "Supabase",
+      "PostgreSQL",
+      "Expo"
+    ],
+    "visibility": "public",
+    "updatedAt": "2025-11-25",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/AdoptMeow.git",
+    "demoUrl": "https://adopt-meow.vercel.app/",
+    "role": "",
+    "category": "Web Full-Stack"
+  },
+  {
+    "name": "PC Builder",
+    "repo": "Pc_Builder",
+    "description": "Rekomendasi rakitan PC berdasarkan anggaran dan kompatibilitas menggunakan pencarian backtracking.",
+    "techStack": [
+      "PHP",
+      "Python",
+      "HTML",
+      "CSS",
+      "Bootstrap"
+    ],
+    "visibility": "public",
+    "updatedAt": "2026-01-05",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/Pc_Builder",
+    "demoUrl": "",
+    "role": "",
+    "category": "AI & Algoritma"
+  },
+  {
+    "name": "Kantin App",
+    "repo": "kantin-app",
+    "description": "Demo pengelolaan menu kantin dengan API Flask dan antarmuka HTML sederhana.",
+    "techStack": [
+      "Python",
+      "Flask",
+      "HTML",
+      "JavaScript",
+      "Docker",
+      "Kubernetes"
+    ],
+    "visibility": "public",
+    "updatedAt": "2026-05-06",
+    "show": false,
+    "pin": false,
+    "githubUrl": "https://github.com/RIFKY26/kantin-app",
+    "demoUrl": "",
+    "role": "",
+    "category": "Web Full-Stack"
+  },
+  {
+    "name": "The Corrupt Fire",
+    "repo": "Mulmed_game",
+    "description": "Visual novel dengan cerita bercabang dan mekanisme battle interaktif berbasis Ren’Py.",
+    "techStack": [
+      "Ren’Py",
+      "Python"
+    ],
+    "visibility": "public",
+    "updatedAt": "2026-12-13",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/Mulmed_game",
+    "demoUrl": "",
+    "role": "",
+    "category": "Game"
+  },
+  {
+    "name": "AdoptMeow Mobile",
+    "repo": "react_native_web",
+    "description": "Kerangka awal aplikasi mobile dan web berbasis Expo dengan navigasi tab.",
+    "techStack": [
+      "TypeScript",
+      "React Native",
+      "Expo",
+      "React Native Web"
+    ],
+    "visibility": "public",
+    "updatedAt": "2026-01-02",
+    "show": false,
+    "pin": false,
+    "githubUrl": "https://github.com/RIFKY26/react_native_web",
+    "demoUrl": "",
+    "role": "",
+    "category": "Web Full-Stack"
+  },
+  {
+    "name": "Hide and Seek The Challenge",
+    "repo": "TMD-2",
+    "description": "Game desktop Java dengan animasi berbasis thread dan penyimpanan skor pemain di SQLite.",
+    "techStack": [
+      "Java",
+      "Swing",
+      "SQLite",
+      "JDBC"
+    ],
+    "visibility": "public",
+    "updatedAt": "2025-12-23",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/TMD-2",
+    "demoUrl": "",
+    "role": "",
+    "category": "Game"
+  },
+  {
+    "name": "Kompres",
+    "repo": "kompres",
+    "description": "Kumpulan skrip kompresi gambar, audio, dan video.",
+    "techStack": [
+      "Python",
+      "Pillow",
+      "FFmpeg"
+    ],
+    "visibility": "private",
+    "updatedAt": "2026-11-22",
+    "show": false,
+    "pin": false,
+    "githubUrl": "https://github.com/RIFKY26/kompres",
+    "demoUrl": "",
+    "role": "",
+    "category": "AI & Algoritma"
+  }
+]
