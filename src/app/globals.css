@@ -83,6 +83,8 @@ h3 { font-size: 22px; line-height: 1.2; letter-spacing: -.035em; font-weight: 74
 .card-description, .dialog-body > p:not(.eyebrow), .about-copy > p { color: var(--muted); line-height: 1.6; }
 .card-description { font-size: 14px; margin-top: 9px; }
 .project-note { border-left: 3px solid #72a88b; padding: 7px 0 7px 10px; font-size: 12px; line-height: 1.5; color: #40574a; margin-top: 10px; }
+.project-highlights { color: var(--muted); font-size: 14px; line-height: 1.6; padding-left: 19px; margin: 15px 0 0; }
+.project-highlights li + li { margin-top: 8px; }
 .role-label { font-size: 13px; color: var(--green); font-weight: 650; margin-top: 6px; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .card-body .badges { margin-top: 16px; margin-bottom: 18px; }

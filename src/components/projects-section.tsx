@@ -91,6 +91,7 @@ export function ProjectsSection({orderedProjects}: {orderedProjects: Project[]})
           {selected.role && <p className="role-label">{selected.role}</p>}
           <p>{selected.description}</p>
           {selected.note && <p className="project-note">{selected.note}</p>}
+          {selected.highlights && <ul className="project-highlights">{selected.highlights.map(highlight => <li key={highlight}>{highlight}</li>)}</ul>}
           <div className="badges">{selected.techStack.map(t => <span key={t}>{t}</span>)}</div>
           <ProjectLinks project={selected}/>
         </div>

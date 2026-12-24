@@ -87,6 +87,35 @@
     "category": "AI & Algoritma"
   },
   {
+    "name": "Rakit — PC Builder",
+    "repo": "Rakit-PC-Builder",
+    "description": "Aplikasi web yang menyusun rekomendasi rakitan PC otomatis berdasarkan budget dan kebutuhan Gaming, Editing, Coding, atau Office. Dilengkapi pemeriksaan kompatibilitas, analisis AI opsional, dan tautan belanja Shopee Affiliate.",
+    "techStack": [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Groq API",
+      "Shopee Affiliate Open API",
+      "Vercel"
+    ],
+    "visibility": "public",
+    "updatedAt": "",
+    "show": true,
+    "pin": true,
+    "githubUrl": "https://github.com/RIFKY26/Pc_Builder",
+    "demoUrl": "https://pc-builder-ten-eta.vercel.app/",
+    "role": "",
+    "category": "Web Full-Stack",
+    "highlights": [
+      "Bounded beam search berjalan langsung di browser pada katalog statis 236 komponen dalam tujuh kategori. Benchmark budget Rp6–30 juta menunjukkan waktu pencarian sekitar 2 ms.",
+      "Validasi otomatis memeriksa socket CPU–motherboard, tipe RAM, daya PSU (TDP CPU + GPU + 50 W), panjang GPU, dan ukuran motherboard terhadap casing.",
+      "Analisis rakitan berbahasa Indonesia memakai Groq API melalui Next.js API Route di server.",
+      "Tautan Shopee memiliki tiga fallback: URL manual, Shopee Affiliate Open API, dan redirect pencarian dengan ID afiliasi.",
+      "Mendukung tema gelap dan terang."
+    ]
+  },
+  {
     "name": "Kantin App",
     "repo": "kantin-app",
     "description": "Demo pengelolaan menu kantin dengan API Flask dan antarmuka HTML sederhana.",

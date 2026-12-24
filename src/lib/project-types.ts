@@ -14,4 +14,5 @@ export type Project = {
   role: string;
   category?: string;
   note?: string;
+  highlights?: string[];
 };
