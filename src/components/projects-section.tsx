@@ -13,6 +13,7 @@ function ProjectLinks({project}: {project: Project}) {
   return <div className="project-links">
     <a className="text-link" href={project.githubUrl} target="_blank" rel="noopener noreferrer"><Icon name="github" size={17}/> Repository <Icon name="upRight" size={15}/></a>
     {project.demoUrl && <a className="text-link" href={project.demoUrl} target="_blank" rel="noopener noreferrer">Live Demo <Icon name="upRight" size={15}/></a>}
+    {!project.demoUrl && project.statusLabel && <span className="text-link project-status">{project.statusLabel}</span>}
   </div>;
 }
 
@@ -98,6 +99,13 @@ export function ProjectsSection({orderedProjects}: {orderedProjects: Project[]})
           <p>{selected.description}</p>
           {selected.note && <p className="project-note">{selected.note}</p>}
           {selected.highlights && <ul className="project-highlights">{selected.highlights.map(highlight => <li key={highlight}>{highlight}</li>)}</ul>}
+          {selected.details && <div className="project-detail-sections">
+            <section><h3>Tujuan</h3><p>{selected.details.purpose}</p></section>
+            <section><h3>Fitur utama</h3><ul>{selected.details.features.map(item => <li key={item}>{item}</li>)}</ul></section>
+            <section><h3>Arsitektur & teknologi</h3><ul>{selected.details.architecture.map(item => <li key={item}>{item}</li>)}</ul></section>
+            <section><h3>Deployment</h3><p>{selected.details.deployment}</p></section>
+            <section><h3>Akses</h3><p>{selected.details.access}</p></section>
+          </div>}
           <div className="badges">{selected.techStack.map(t => <span key={t}>{t}</span>)}</div>
           <ProjectLinks project={selected}/>
         </div>

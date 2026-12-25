@@ -3,7 +3,6 @@ import type { Project } from "./project-types";
 
 const projects: Project[] = data;
 const visible = projects.filter((project) => project.show);
-export const orderedProjects = [
-  ...visible.filter((project) => project.pin),
-  ...visible.filter((project) => !project.pin),
-];
+export const orderedProjects = [...visible].sort(
+  (a, b) => (a.order ?? Number.MAX_SAFE_INTEGER) - (b.order ?? Number.MAX_SAFE_INTEGER),
+);

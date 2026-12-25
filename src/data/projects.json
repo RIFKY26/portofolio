@@ -2,7 +2,8 @@
   {
     "name": "PELAJARIN Dinamis",
     "repo": "pelajarin-dinamis",
-    "description": "Platform pembelajaran gamifikasi adaptif dengan dashboard siswa, guru, dan orang tua yang menggunakan Supabase.",
+    "description": "Platform belajar adaptif dengan materi, latihan, dan progres siswa; guru mengelola kelas serta tugas, sementara orang tua dapat memantau perkembangan anak.",
+    "cardDescription": "Platform belajar adaptif untuk siswa, guru, dan orang tua dengan latihan, tugas kelas, serta pemantauan progres.",
     "techStack": [
       "TypeScript",
       "Next.js",
@@ -13,17 +14,33 @@
     ],
     "visibility": "public",
     "updatedAt": "2026-12-22",
+    "order": 1,
     "show": true,
     "pin": true,
     "githubUrl": "https://github.com/RIFKY26/pelajarin-dinamis",
     "demoUrl": "https://pelajarin-flame.vercel.app/",
     "role": "",
-    "category": "Web Full-Stack"
+    "category": "Web Full-Stack",
+    "details": {
+      "purpose": "Mendukung proses belajar siswa lewat materi dan latihan adaptif, serta memberi guru dan orang tua alat untuk mengikuti progres belajar.",
+      "features": [
+        "Dashboard dan alur belajar untuk siswa, termasuk materi, latihan atau asesmen, progres, dan elemen gamifikasi.",
+        "Fitur guru untuk mengelola kelas dan tugas; fitur orang tua untuk menghubungkan akun dengan siswa dan memantau perkembangan.",
+        "Akses berbasis peran untuk siswa, guru, dan orang tua."
+      ],
+      "architecture": [
+        "Next.js App Router, React, TypeScript, dan Tailwind CSS.",
+        "Supabase dan PostgreSQL untuk autentikasi serta data aplikasi; kode database menyertakan kebijakan akses berbasis peran dan row-level security."
+      ],
+      "deployment": "Demo tersedia di Vercel. Fitur data memerlukan konfigurasi Supabase dan skema database proyek.",
+      "access": "Buka demo web untuk menjelajahi antarmuka; akses ke fitur akun bergantung pada layanan Supabase yang dikonfigurasi."
+    }
   },
   {
     "name": "SatSet Web",
     "repo": "SatSet-Web",
-    "description": "Demo web interaktif SatRide dan SatSend berbasis Next.js PWA dengan transaksi yang disimulasikan di browser.",
+    "description": "Demo PWA layanan SatRide dan SatSend dengan peta, pelacakan, riwayat, dan alur pembayaran simulasi. Repository juga memuat rancangan 10 microservice Go, konfigurasi Kubernetes, serta pipeline Jenkins.",
+    "cardDescription": "Demo PWA SatRide dan SatSend dengan peta serta transaksi simulasi; kode backend Go dan konfigurasi deployment disediakan terpisah.",
     "techStack": [
       "Go",
       "Next.js",
@@ -35,14 +52,29 @@
       "Jenkins"
     ],
     "visibility": "public",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
+    "order": 2,
     "show": true,
     "pin": true,
     "githubUrl": "https://github.com/RIFKY26/SatSet-Web",
     "demoUrl": "https://sat-set-web.vercel.app/",
     "role": "",
     "category": "Web Full-Stack",
-    "note": "Sepuluh microservice Go merupakan rancangan arsitektur backend. Demo web live berupa aplikasi Next.js PWA."
+    "note": "Sepuluh microservice Go merupakan rancangan arsitektur backend. Demo web live berupa aplikasi Next.js PWA dengan transaksi yang disimulasikan di browser.",
+    "details": {
+      "purpose": "Menampilkan pengalaman layanan perjalanan dan pengiriman dalam sebuah demo web interaktif.",
+      "features": [
+        "Alur SatRide dan SatSend, pemilihan lokasi dan peta, simulasi pembayaran SatPay, status perjalanan atau kiriman, notifikasi, rating, riwayat, dan profil.",
+        "PWA dengan manifest dan service worker; logika demo mencakup perhitungan jarak berbasis koordinat.",
+        "Repository menyertakan sepuluh microservice Go beserta berkas Kubernetes dan Jenkins."
+      ],
+      "architecture": [
+        "Web: Next.js App Router, React, TypeScript, Tailwind CSS, dan Leaflet.",
+        "Demo web menyimpan simulasi transaksi, akun, saldo, dan status di localStorage; layanan Go adalah source backend terpisah, bukan layanan yang dipakai demo Vercel."
+      ],
+      "deployment": "Demo Next.js PWA dipublikasikan di Vercel dari direktori web. Microservice Go serta konfigurasi Kubernetes/Jenkins berada di repository dan tidak membentuk backend live demo.",
+      "access": "Gunakan demo Vercel untuk menjelajahi simulasi di browser. Data simulasi lokal browser, bukan transaksi layanan produksi."
+    }
   },
   {
     "name": "AdoptMeow",
@@ -58,13 +90,30 @@
       "Expo"
     ],
     "visibility": "public",
-    "updatedAt": "2025-11-25",
+    "updatedAt": "2026-12-24",
+    "order": 3,
     "show": true,
     "pin": true,
     "githubUrl": "https://github.com/RIFKY26/AdoptMeow.git",
     "demoUrl": "https://adopt-meow.vercel.app/",
     "role": "",
-    "category": "Web Full-Stack"
+    "category": "Web Full-Stack",
+    "note": "Kode web dan mobile saat ini menggunakan Supabase. Repository masih menyimpan manifest backend lama yang mencantumkan Fastify dan MySQL; itu tidak digunakan sebagai stack aplikasi web yang ditampilkan.",
+    "details": {
+      "purpose": "Menghubungkan calon adopter, shelter, dan admin dalam alur adopsi serta perawatan kucing.",
+      "features": [
+        "Aplikasi web mendukung alur adopsi, laporan kucing terlantar, donasi, dan perawatan dengan tiga peran: Adopter, Shelter, dan Admin.",
+        "Repository juga menyertakan aplikasi mobile berbasis Expo.",
+        "Web dan mobile mengakses Supabase; repository turut menyimpan berkas SQL aplikasi."
+      ],
+      "architecture": [
+        "Web: Vue 3, Vue Router, Pinia, Vite, JavaScript, dan Supabase JS.",
+        "Mobile: Expo SDK 54, React Native, TypeScript, dan Supabase JS.",
+        "Supabase menyediakan backend PostgreSQL. Folder backend lama masih memiliki dependency Fastify dan MySQL pada manifest; jangan disamakan dengan stack web/mobile saat ini."
+      ],
+      "deployment": "Demo Vercel yang tercantum adalah aplikasi web. Aplikasi mobile merupakan source Expo terpisah dan membutuhkan lingkungan pengembangan mobile.",
+      "access": "Demo web dapat dibuka di browser. Pengujian fitur akun memerlukan konfigurasi Supabase; source mobile tersedia di repository."
+    }
   },
   {
     "name": "Rakit — PC Builder",
@@ -81,7 +130,8 @@
       "Vercel"
     ],
     "visibility": "public",
-    "updatedAt": "",
+    "updatedAt": "2026-01-05",
+    "order": 4,
     "show": true,
     "pin": true,
     "githubUrl": "https://github.com/RIFKY26/Pc_Builder",
@@ -94,7 +144,23 @@
       "Analisis rakitan berbahasa Indonesia memakai Groq API melalui Next.js API Route di server.",
       "Tautan Shopee memiliki tiga fallback: URL manual, Shopee Affiliate Open API, dan redirect pencarian dengan ID afiliasi.",
       "Mendukung tema gelap dan terang."
-    ]
+    ],
+    "details": {
+      "purpose": "Menyusun rekomendasi rakitan PC sesuai batas budget dan kebutuhan seperti Gaming, Editing, Coding, atau Office.",
+      "features": [
+        "Bounded beam search di browser memilih kombinasi dari katalog statis 236 komponen dalam tujuh kategori; README melaporkan benchmark pencarian sekitar 2 ms pada rentang Rp6–30 juta.",
+        "Pemeriksaan socket CPU dan motherboard, tipe RAM, kebutuhan daya PSU (TDP CPU + TDP GPU + 50 W), panjang GPU, serta ukuran motherboard terhadap casing.",
+        "Analisis rakitan berbahasa Indonesia melalui Groq API dari Next.js API Route sisi server.",
+        "Tautan belanja Shopee memakai fallback URL manual, Affiliate Open API, dan redirect pencarian ber-ID afiliasi; tersedia tema gelap dan terang."
+      ],
+      "architecture": [
+        "Next.js 15 App Router, React 19, TypeScript, Tailwind CSS 4, dan Vercel.",
+        "Katalog dan pencarian rakitan berjalan di browser; endpoint server menangani analisis Groq dan pembuatan tautan Shopee.",
+        "Harga katalog adalah estimasi statis dan skor performa merupakan estimasi relatif, bukan benchmark perangkat keras."
+      ],
+      "deployment": "Demo Next.js live di Vercel. Fitur analisis Groq dan integrasi Affiliate API bergantung pada konfigurasi environment di deployment; alur fallback pencarian disediakan di kode.",
+      "access": "Gunakan demo untuk menyusun rakitan di browser. Analisis AI dan sebagian integrasi afiliasi dapat bergantung pada konfigurasi layanan."
+    }
   },
   {
     "name": "Kantin App",
@@ -120,19 +186,41 @@
   {
     "name": "The Corrupt Fire",
     "repo": "Mulmed_game",
-    "description": "Visual novel dengan cerita bercabang dan mekanisme battle interaktif berbasis Ren’Py.",
+    "description": "Visual novel desktop Ren’Py dengan cerita bercabang dan pertarungan interaktif. Repository berisi source game serta aset; tidak ditemukan build desktop siap unduh atau demo web.",
+    "cardDescription": "Visual novel desktop Ren’Py dengan pilihan cerita bercabang dan segmen pertarungan interaktif.",
     "techStack": [
       "Ren’Py",
       "Python"
     ],
     "visibility": "public",
     "updatedAt": "2026-12-13",
+    "order": 6,
     "show": true,
     "pin": true,
     "githubUrl": "https://github.com/RIFKY26/Mulmed_game",
     "demoUrl": "",
     "role": "",
-    "category": "Game"
+    "category": "Game",
+    "statusLabel": "Desktop Build (Ren’Py)",
+    "highlights": [
+      "Judul game dan versinya tercantum pada konfigurasi Ren’Py; source cerita dan aset berada dalam folder game/.",
+      "Cerita menyediakan cabang route/Anarchy dan route/Reformation.",
+      "Folder game memuat battle node reusable serta aset gambar dan audio yang digunakan oleh proyek."
+    ],
+    "details": {
+      "purpose": "Proyek visual novel multimedia desktop yang menggabungkan narasi bercabang dengan segmen pertarungan.",
+      "features": [
+        "Pilihan cerita dengan route/Anarchy dan route/Reformation.",
+        "Battle node yang dapat digunakan kembali di dalam skrip Ren’Py.",
+        "Source menyertakan aset visual dan audio game."
+      ],
+      "architecture": [
+        "Ren’Py dengan skrip Python untuk alur visual novel dan sistem battle.",
+        "Aset game tersimpan di direktori game/; README repository saat ini hanya berisi nama repository."
+      ],
+      "deployment": "Tidak ditemukan URL demo web atau paket desktop siap unduh di repository yang diaudit.",
+      "access": "Ini build desktop Ren’Py, bukan game browser. Untuk menjalankan source, unduh Ren’Py SDK/Launcher dari situs resmi Ren’Py, buka direktori repository sebagai proyek, lalu jalankan dari Launcher. Repository GitHub berisi source dan aset; tidak ada tautan executable yang dapat diberikan saat ini."
+    }
   },
   {
     "name": "AdoptMeow Mobile",
@@ -156,7 +244,7 @@
   {
     "name": "SKYBREAKER",
     "repo": "TMD-2",
-    "description": "Game tembak pesawat bergaya piksel yang berjalan di browser. Kendalikan pesawat, bertahan dari gelombang musuh dan boss, kumpulkan power-up, lalu catat skor terbaik.",
+    "description": "Game aksi tembak pesawat bergaya piksel yang berjalan di browser, dengan gelombang musuh, boss, power-up, audio, dan kontrol keyboard maupun sentuh.",
     "cardDescription": "Game tembak pesawat bergaya piksel di browser. Hadapi gelombang alien, boss, dan raih skor terbaik.",
     "techStack": [
       "React",
@@ -169,7 +257,8 @@
       "SQLite (legacy)"
     ],
     "visibility": "public",
-    "updatedAt": "2025-12-23",
+    "updatedAt": "2026-12-25",
+    "order": 5,
     "show": true,
     "pin": true,
     "githubUrl": "https://github.com/RIFKY26/TMD-2.git",

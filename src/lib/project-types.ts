@@ -15,4 +15,13 @@ export type Project = {
   category?: string;
   note?: string;
   highlights?: string[];
+  order?: number;
+  statusLabel?: string;
+  details?: {
+    purpose: string;
+    features: string[];
+    architecture: string[];
+    deployment: string;
+    access: string;
+  };
 };
