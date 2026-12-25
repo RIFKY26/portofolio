@@ -154,23 +154,36 @@
     "category": "Web Full-Stack"
   },
   {
-    "name": "Hide and Seek The Challenge",
+    "name": "SKYBREAKER",
     "repo": "TMD-2",
-    "description": "Game desktop Java dengan animasi berbasis thread dan penyimpanan skor pemain di SQLite.",
+    "description": "Game tembak pesawat bergaya piksel yang berjalan di browser. Kendalikan pesawat, bertahan dari gelombang musuh dan boss, kumpulkan power-up, lalu catat skor terbaik.",
+    "cardDescription": "Game tembak pesawat bergaya piksel di browser. Hadapi gelombang alien, boss, dan raih skor terbaik.",
     "techStack": [
-      "Java",
-      "Swing",
-      "SQLite",
-      "JDBC"
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Canvas API",
+      "localStorage",
+      "Java (legacy)",
+      "SQLite (legacy)"
     ],
     "visibility": "public",
     "updatedAt": "2025-12-23",
     "show": true,
     "pin": true,
-    "githubUrl": "https://github.com/RIFKY26/TMD-2",
-    "demoUrl": "",
+    "githubUrl": "https://github.com/RIFKY26/TMD-2.git",
+    "demoUrl": "https://tmd-2.vercel.app/",
     "role": "",
-    "category": "Game"
+    "category": "Game",
+    "note": "Repository utama berisi game web SKYBREAKER. Implementasi Java desktop sebelumnya tersedia di folder legacy-java/.",
+    "highlights": [
+      "Game aksi pesawat bergaya piksel menggunakan React, TypeScript, Vite, Tailwind CSS, dan Canvas API.",
+      "Kontrol keyboard: WASD atau panah untuk bergerak, Spasi untuk menembak, X untuk rudal, B untuk EMP, P atau Escape untuk jeda, dan F untuk menyalakan atau mematikan auto-fire.",
+      "Mendukung kontrol sentuh di perangkat mobile, audio musik dan efek suara, power-up, wave, serta pertarungan boss.",
+      "Skor terbaik dan data pilot disimpan di browser melalui localStorage.",
+      "Implementasi Java Swing dan SQLite sebelumnya tetap tersedia sebagai proyek legacy di legacy-java/."
+    ]
   },
   {
     "name": "Kompres",
